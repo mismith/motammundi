@@ -1,0 +1,8 @@
+#mm_bg{display:none !important;}
+#fb-root>div{left:-575px !important;}
+img{max-width:400px;}
+.MMWindow{margin-left:10px;margin-right:10px;}.MMWindow.photo{margin:10px auto;}
+.table>*{float:left;width:auto !important;margin:10px auto;}
+ul.tags{font-size:inherit;}
+#vid{width:380px;height:213.75px;}
+#options #lightbulb{display:none;}
